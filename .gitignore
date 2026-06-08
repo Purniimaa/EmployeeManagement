@@ -1,0 +1,55 @@
+# Build outputs
+/bin/
+/obj/
+/artifacts/
+/publish/
+/publish_output/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider / JetBrains
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# NuGet and packages
+*.nupkg
+packages/
+.nuget/
+
+# Runtime / deployment
+appsettings.*.Local.json
+secrets.json
+*.log
+wwwroot/uploads/
+
+# Databases
+*.mdf
+*.ldf
+*.sqlite
+*.db
+*.db3
+
+# Test results / coverage
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# Node/npm (if present)
+node_modules/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Misc
+*.cache
+*.pid
