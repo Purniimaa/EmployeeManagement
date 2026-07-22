@@ -34,6 +34,13 @@
                             <a class="nav-link px-3 text-dark @((ViewContext.RouteData.Values["controller"]?.ToString() == "Employee" && ViewContext.RouteData.Values["action"]?.ToString() == "List") ? "active" : "")"
                                asp-area="" asp-controller="Employee" asp-action="List">	👥Employee List</a>
                         </li>
+                        <li class="nav-item ms-2">
+                       <form asp-controller="Account" asp-action="Logout" method="post">
+                       <button type="submit" class="btn btn-danger btn-sm">
+                       <i class="bi bi-box-arrow-right"></i> Logout
+                       </button>
+                       </form>
+                       </li>
                      
                     </ul>
 

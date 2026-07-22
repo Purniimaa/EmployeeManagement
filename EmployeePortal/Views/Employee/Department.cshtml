@@ -1,0 +1,52 @@
+﻿@model IEnumerable<EmployeePortal.Models.Department>
+
+@{
+    ViewData["Title"] = "Departments";
+}
+
+<div class="container mt-5">
+    <h2 class="text-center mb-4">🏢 Departments</h2>
+
+    <div class="row">
+        @foreach (var department in Model)
+        {
+            <div class="col-md-4 mb-4">
+                <div class="card shadow border-0 rounded-4 h-100">
+                    <div class="card-body text-center">
+
+                        @if (department.Name == "HR")
+                        {
+                            <div class="display-3 mb-3">👥</div>
+                        }
+                        else if (department.Name == "Sales")
+                        {
+                            <div class="display-3 mb-3">📈</div>
+                        }
+                        else if (department.Name == "Admin")
+                        {
+                            <div class="display-3 mb-3">⚙️</div>
+                        }
+                        else
+                        {
+                            <div class="display-3 mb-3">🏢</div>
+                        }
+
+                        <h4>@department.Name</h4>
+
+                        <p class="text-muted">
+                            Department ID: <strong>@department.Id</strong>
+                        </p>
+
+                        <a asp-controller="Employee"
+                           asp-action="List"
+                           asp-route-SelectedDepartmentId="@department.Id"
+                           class="btn btn-primary rounded-pill">
+                            View Employees
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>

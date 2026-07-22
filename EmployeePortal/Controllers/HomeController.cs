@@ -1,11 +1,13 @@
 using EmployeePortal.Models;
 using EmployeePortal.Services;
 using EmployeePortal.ViewModels;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using System.Diagnostics;
 
 namespace EmployeePortal.Controllers
 {
+    [Authorize]
     public class HomeController : Controller
     {
         private readonly EmployeeService _employeeService;

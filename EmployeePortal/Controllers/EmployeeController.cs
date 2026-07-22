@@ -1,10 +1,13 @@
 ﻿using EmployeePortal.Models;
 using EmployeePortal.Services;
 using EmployeePortal.ViewModels;
+using Microsoft.AspNetCore.Authentication;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace EmployeePortal.Controllers
 {
+    [Authorize(Roles = "Admin")]
     public class EmployeeController : Controller
     {
          private readonly EmployeeService _employeeService;
@@ -159,6 +162,15 @@ namespace EmployeePortal.Controllers
                 if (employee == null) return NotFound();
                 return View(employee);
             }
+
+        [HttpGet]
+        public async Task<IActionResult> Department()
+        {
+            var departments = await _employeeService.GetDepartmentsAsync();
+
+            return View(departments);
         }
+
+    }
     }
 
