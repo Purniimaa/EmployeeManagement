@@ -63,59 +63,6 @@ graph LR
   Controllers --> Views
   Views --> Browser
 ```
-
-## Application Workflow
-
-```mermaid
-flowchart TD
-  A[User opens app] --> B{Authenticated?}
-  B -- No --> C[Login (AccountController)]
-  B -- Yes --> D[Home Dashboard]
-  D --> E[Employee List (Admin only)]
-  E --> F[Create/Edit/Delete Employee]
-  F --> G[EmployeeService -> ApplicationDbContext]
-  G --> H[SQL Server]
-```
-
-## Database ER Diagram
-
-```mermaid
-erDiagram
-	DEPARTMENTS {
-		int Id PK
-		string Name
-		bool IsActive
-	}
-	DESIGNATIONS {
-		int Id PK
-		string Name
-		int DepartmentId FK
-		bool IsActive
-	}
-	EMPLOYEETYPES {
-		int Id PK
-		string Name
-		bool IsActive
-	}
-	EMPLOYEES {
-		int Id PK
-		string FullName
-		string Email
-		int DepartmentId FK
-		int DesignationId FK
-		DateTime HireDate
-		DateTime DateOfBirth
-		int EmployeeTypeId FK
-		string Gender
-		decimal Salary
-	}
-
-	DEPARTMENTS ||--o{ DESIGNATIONS : has
-	DEPARTMENTS ||--o{ EMPLOYEES : has
-	DESIGNATIONS ||--o{ EMPLOYEES : referenced_by
-	EMPLOYEETYPES ||--o{ EMPLOYEES : has
-```
-
 ## Technology Stack
 
 | Component | Implementation |
