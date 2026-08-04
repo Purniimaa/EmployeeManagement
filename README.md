@@ -23,7 +23,7 @@ This repository contains an ASP.NET Core MVC web application that provides a sim
 
 ### Login
 
-![Login](screenshots/login.png)
+![Login](EmployeePortal/screenshots/login.png)
 
 ### Dashboard
 
