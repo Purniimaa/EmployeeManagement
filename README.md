@@ -1,5 +1,9 @@
-﻿
-# Employee Management System
+
+<h1 align="center">Employee Management System</h1>
+
+<p align="center">
+ASP.NET Core MVC • SQL Server • Bootstrap
+</p>
 
 ## Project Banner
 
