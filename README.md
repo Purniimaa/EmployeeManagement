@@ -27,29 +27,29 @@ This repository contains an ASP.NET Core MVC web application that provides a sim
 
 ### Dashboard
 
-![Dashboard - Part 1](screenshots/dashboard.png)
+![Dashboard - Part 1](EmployeePortal/screenshots/dashboard.png)
 
-![Dashboard - Part 2](screenshots/dashboard1.png)
+![Dashboard - Part 2](EmployeePortal/screenshots/dashboard1.png)
 
 ### Employee List
 
-![Employee List](screenshots/employeelist.png)
+![Employee List](EmployeePortal/screenshots/employeelist.png)
 
 ### Create Employee
 
-![Create Employee](screenshots/create.png)
+![Create Employee](EmployeePortal/screenshots/create.png)
 
 ### Update Employee
 
-![Update Employee](screenshots/update.png)
+![Update Employee](EmployeePortal/screenshots/update.png)
 
 ### Employee Details
 
-![Employee Details](screenshots/details.png)
+![Employee Details](EmployeePortal/screenshots/details.png)
 
 ### Delete Employee
 
-![Delete Employee](screenshots/delete.png)
+![Delete Employee](EmployeePortal/screenshots/delete.png)
 
 
 ## System Architecture
